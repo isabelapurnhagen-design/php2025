@@ -21,7 +21,7 @@
       require_once("mes.php");
       if (isset($_GET["inmes"])) {
         //consultar e mostrar o nome mês
-        echo "<p></p>O mês informado ".$_GET["inmes"]." corresponde ao mês de ".mes($_GET["inmes"])."</p>";
+        echo "<p></p>O mês informado ".$_GET["inmes"]." corresponde ao mês de ".mes($_GET["inmes"]).".</p>";
       }
     include_once("../estrutura/footer.php");
    ?> 
